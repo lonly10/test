@@ -1,0 +1,13 @@
+# Configuración de FlyPlugin
+
+# Mensaje de activación/desactivación
+enable-message: true
+
+# Sonido al activar/desactivar el vuelo
+sound-effect: true
+
+# Velocidad de vuelo (0.1 es la velocidad normal)
+fly-speed: 0.1
+
+# Permitir vuelo en modo supervivencia sin caer daño
+no-fall-damage-while-flying: true

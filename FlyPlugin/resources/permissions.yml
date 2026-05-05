@@ -1,0 +1,22 @@
+commands:
+  fly:
+    description: "Activa o desactiva el modo de vuelo"
+    usage: "/fly [jugador]"
+    permission: "flyplugin.command.fly"
+    aliases: ["volar", "flight"]
+
+permissions:
+  flyplugin.command.fly:
+    description: "Permite usar el comando /fly en uno mismo"
+    default: true
+  
+  flyplugin.command.fly.others:
+    description: "Permite usar el comando /fly en otros jugadores"
+    default: op
+  
+  flyplugin.admin:
+    description: "Permisos de administrador para FlyPlugin"
+    default: op
+    children:
+      flyplugin.command.fly: true
+      flyplugin.command.fly.others: true
